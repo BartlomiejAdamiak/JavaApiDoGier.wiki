@@ -1,1 +1,0 @@
-![Project_banner](https://zapodaj.net/images/d69ccdfdd1cd7.jpg)
