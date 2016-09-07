@@ -8,6 +8,10 @@
 
 2. public Player findPlayerById(String playerId)
     Given id of a player method returns a player instance.
+    Example input:
+    "76561197990828076"
+    Example return:
+    {Player}
     Check player model for further information.
 
 3. public String getName(String playerId)
